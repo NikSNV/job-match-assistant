@@ -1,0 +1,26 @@
+# LangChain и компоненты
+langchain==0.2.16
+langchain-openai==0.1.25
+langchain-community==0.2.16
+langchain-core==0.2.43
+langchain-text-splitters==0.2.4
+
+# OpenAI
+openai==1.109.1
+tiktoken==0.12.0
+
+# Векторная база данных
+chromadb==1.4.1
+
+# Работа с PDF
+pypdf==6.6.0
+
+# Переменные окружения
+python-dotenv==1.2.1
+
+# Веб-интерфейс
+streamlit==1.53.0
+
+# Дополнительные зависимости
+pydantic==2.12.5
+SQLAlchemy==2.0.45
